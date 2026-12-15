@@ -78,11 +78,57 @@ Turn scattered operational data into reliable platforms and AI products that peo
 <img src="https://img.shields.io/badge/Loki-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
 <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
 <img src="https://img.shields.io/badge/Hangfire-5C2D91?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white" />
+<img src="https://img.shields.io/badge/Tesseract_OCR-3C3C3C?style=for-the-badge&logoColor=white" />
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 
 ---
 
-### ☕ Featured project: Agro Voice
+## ⭐ Featured projects
+
+### ☕ Coffee: contract-to-cash platform for a coffee cooperative
+
+**Production system built at COOMAP that replaced spreadsheets and scattered e-mails with a single flow:** a coffee contract enters once, read by AI from the PDF, and from there the system drives shipments, invoices, billing, export, sales and dashboards, enforcing business rules automatically. Live in production since Sep 2026.
+
+<p>
+  <img src="https://img.shields.io/badge/29-screens-3FB950?style=flat-square" />
+  <img src="https://img.shields.io/badge/67-Postgres_tables-4169E1?style=flat-square" />
+  <img src="https://img.shields.io/badge/122-versioned_migrations-161b22?style=flat-square" />
+  <img src="https://img.shields.io/badge/66_real_contracts-AI_calibration_corpus-D97757?style=flat-square" />
+  <img src="https://img.shields.io/badge/human--in--the--loop-100%25-F2C811?style=flat-square" />
+</p>
+
+```
+Broker e-mail ──► IMAP watcher (every 5 min) ──► SHA-256 dedup + triage (OCR, no AI cost)
+                                                        │
+                                   Claude reads the PDF into structured fields
+                                                        │
+                              Human review queue (PDF side by side, per-field accuracy)
+                                                        │
+              Contract ──► Shipments ──► Invoices ──► Billing ──► Dashboards & alerts
+```
+
+**Applied AI, with guardrails**
+- 🧾 **PDF to structured contract:** parties, bags, screen size, crop, price, dates and certifications, with the source text kept next to each field.
+- 🙋 **AI never approves anything:** every reading goes to a human review queue; each correction becomes an accuracy metric per field and per broker.
+- 💸 **Pay once per document:** SHA-256 fingerprint dedup, plus OCR triage (Tesseract, on-premise) that drops invoices, CT-e/MDF-e and non-contract files before any model call. Readings cost a few US cents per contract and are logged with model, tokens and cost.
+- 🔍 **Two independent checks for buy vs. sell**, errata detection with two matching evidences, and scanned PDFs read from the image but always reviewed against the original.
+
+**Engineering that keeps it reliable**
+- 🗄️ **Business rules live in the database:** constraints and database-side audit, so every screen and API call obeys the same rules (invoices must close the shipment, history is immutable, cancelling requires a reason).
+- 🔐 **Per-screen and per-button permissions** enforced on the server; a CI test calls every API route with a no-permission user.
+- 🚦 **CI/CD gate:** DB built from scratch, rule suites, API and parser tests, type and lint checks, smoke tests, then images to GHCR.
+- 🧪 **Migration rehearsal on a copy of production** in an isolated network before deploy, health checks end to end and **automatic rollback**.
+- 💾 **Backups verified daily by restore:** tables, migrations and row counts compared against production.
+- 📡 Monitoring with Zabbix, alerts recalculated every 10 minutes that close themselves when the cause is gone.
+
+**Modules:** sales and purchase contracts · shipments with partials · invoices and billing · export in USD (21-step pipeline from contract to payment, fixation, costs in US$ ct/lb) · service orders and sales control · grower commitments · washout · review and audit.
+
+`PostgreSQL 17` · `Claude API` · `Tesseract OCR` · `Node.js` · `Docker` · `Nginx` · `GitHub Actions` · `GHCR` · `Zabbix` · `Let's Encrypt`
+
+<sub>Internal system of the cooperative: the code is private.</sub>
+
+### 📞 Agro Voice: AI voice agent for a coffee warehouse
 
 **An AI voice agent that answers phone calls from coffee growers and resolves them end to end**, built as a robust system, not a demo chatbot.
 
