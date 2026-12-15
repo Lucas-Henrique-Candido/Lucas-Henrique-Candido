@@ -1,7 +1,8 @@
 <h1 align="center">Hi, I'm Lucas Henrique Cândido 👋</h1>
 
 <p align="center">
-  <b>🇺🇸 English</b> · <a href="https://github.com/Lucas-Henrique-Candido/Lucas-Henrique-Candido/blob/main/README.pt-BR.md">🇧🇷 Português</a>
+  <a href="https://github.com/Lucas-Henrique-Candido"><img alt="English" src="https://img.shields.io/badge/English-%E2%9C%93-3FB950?style=for-the-badge&logo=googletranslate&logoColor=white" /></a>
+  <a href="https://github.com/Lucas-Henrique-Candido/Lucas-Henrique-Candido/blob/main/README.pt-BR.md"><img alt="Português" src="https://img.shields.io/badge/Portugu%C3%AAs-30363D?style=for-the-badge&logo=googletranslate&logoColor=white" /></a>
 </p>
 
 <p align="center">
