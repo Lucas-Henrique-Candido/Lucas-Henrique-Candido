@@ -82,12 +82,41 @@ Turn scattered operational data into reliable platforms and AI products that peo
 
 ---
 
-### 🚀 Side projects
+### ☕ Featured project: Agro Voice
+
+**An AI voice agent that answers phone calls from coffee growers and resolves them end to end**, built as a robust system, not a demo chatbot.
+
+Growers call the warehouse and the agent identifies them by caller ID (or CPF), then:
+- 📅 books, reschedules and cancels **coffee delivery windows** with limited slots
+- 💰 checks the grower's **stored coffee balance**
+- 📈 quotes the **daily coffee price**
+- 📝 leaves a message for the human team when the request is out of scope
+
+```
+Grower calls ──► SIP trunk ──► LiveKit Cloud (real-time audio)
+                                     │
+                 Python worker (LiveKit Agents)
+                 ├─ VAD Silero + turn detection + barge-in
+                 ├─ STT  Deepgram nova-3 (pt-BR)
+                 ├─ LLM  Claude with 9 tools  ──► Postgres
+                 └─ TTS  Cartesia sonic-3 (pt-BR)
+```
+
+**What makes it robust**
+- 🔒 **No overbooking under concurrency:** a single conditional `UPDATE ... WHERE reservados < capacidade RETURNING *`, no read-then-write race and no app-level locks. Safe with multiple workers.
+- ♻️ **Idempotent tool calls:** a partial unique index blocks duplicate bookings if the LLM repeats a call; insert and increment share one transaction.
+- 🔁 **All-or-nothing rescheduling:** if the new window is full, the original booking stays valid.
+- 🛡️ **CHECK constraints** as the last line of defense.
+- 🧪 **Proven by tests:** 50 simultaneous bookings on a 5-slot window, exactly 5 succeed.
+- 🗣️ **Speech-first formatting:** dates, currency, coffee bags and protocol numbers formatted to sound natural in Portuguese.
+
+`Python` · `LiveKit Agents` · `Claude` · `Deepgram` · `Cartesia` · `SQLAlchemy` · `PostgreSQL` · `Pytest` · `Docker`
+
+### 🚀 Other projects
 
 | Project | What it does | Stack |
 |---|---|---|
 | **🐾 Toca** | 24/7 voice receptionist for veterinary clinics: recognizes callers, books and reschedules by real availability, handles emergencies and logs transcript and cost per call. Multi-tenant. | Python · LiveKit · Claude · Deepgram · Cartesia · Postgres · Docker |
-| **☕ Agro Voice** | Voice agent for a coffee warehouse: books delivery windows with limited slots, checks stored balance, quotes the daily price. No overbooking under concurrent calls. | Python · LiveKit · Claude · SQLAlchemy · Postgres · Docker |
 | **💅 [Studio Lari Designer](https://landing-lari-designer.vercel.app)** | Landing page for a brow studio with online booking (Cal.com), map and local SEO. | HTML · CSS · JavaScript · Vercel |
 
 ### 🧠 How I build
