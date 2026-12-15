@@ -1,6 +1,10 @@
 <h1 align="center">Hi, I'm Lucas Henrique Cândido 👋</h1>
 
 <p align="center">
+  <b>🇺🇸 English</b> · <a href="https://github.com/Lucas-Henrique-Candido/Lucas-Henrique-Candido/blob/main/README.pt-BR.md">🇧🇷 Português</a>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3FB950&center=true&vCenter=true&width=680&lines=Data+Engineer+%26+AI+Engineer;Airflow+%C2%B7+dbt+%C2%B7+BigQuery+%C2%B7+Python;Distributed+pipelines+%26+applied+AI" alt="Data Engineer & AI Engineer" />
 </p>
 
