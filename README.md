@@ -1,79 +1,100 @@
-<h1 align="center">Olá, eu sou o Lucas 👋</h1>
+<h1 align="center">Hi, I'm Lucas Henrique Cândido 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3FB950&center=true&vCenter=true&width=640&lines=Data+Engineer+%26+AI+Engineer;SQL%2C+pipelines+e+BI+que+viram+decis%C3%A3o;Agentes+de+voz+com+LLM+e+tool+calling" alt="Data Engineer & AI Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3FB950&center=true&vCenter=true&width=680&lines=Data+Engineer+%26+AI+Engineer;Airflow+%C2%B7+dbt+%C2%B7+BigQuery+%C2%B7+Python;Distributed+pipelines+%26+applied+AI" alt="Data Engineer & AI Engineer" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/📍_Sul_de_Minas_Gerais-Brasil-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/foco-Dados_%2B_IA_aplicada-3FB950?style=flat-square" />
+  <a href="https://www.linkedin.com/in/lucashenriquedev"><img src="https://img.shields.io/badge/LinkedIn-lucashenriquedev-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/📍_Minas_Gerais-Brazil-161b22?style=flat-square" />
+  <img src="https://img.shields.io/badge/🌎_Open_to-remote_roles-3FB950?style=flat-square" />
+  <img src="https://img.shields.io/badge/🗣️_PT--BR_%7C_EN-161b22?style=flat-square" />
 </p>
 
 ---
 
-### 🧭 Sobre mim
+### 🧭 About me
 
-Sou engenheiro de dados e de IA. Meu trabalho é pegar dado espalhado, organizar, modelar e entregar como informação confiável, seja em um dashboard, numa API ou num agente que conversa com o cliente.
+Data Engineer and AI Engineer focused on **high-throughput distributed pipelines**, **medallion architectures** and **production-grade LLM workflows**. I design idempotent ETL/ELT pipelines, tune cloud data warehouses and integrate generative AI with strict schema validation and cost controls, always with observability and CI/CD built in.
 
-- 📊 **Dados no dia a dia:** SQL, modelagem, pipelines e dashboards em Power BI e BigQuery.
-- 🤖 **IA aplicada:** construo agentes de voz que atendem ligações, consultam o banco e agendam sozinhos, com LLM, STT e TTS em tempo real.
-- 🛠️ **Do banco ao deploy:** regra de negócio no lugar certo, testes, Docker e custo medido.
+- 🏗️ Currently **Data & AI Engineer at COOMAP**, building a medallion data platform for SAP Business One.
+- 🎓 Postgraduate in **Applied AI Software Engineering** (UNIPDS, in progress) · Systems Analysis and Development (Impacta).
+- 🎯 Open to **remote** opportunities as Data Engineer, AI Engineer or Data Infrastructure Engineer.
 
-### 🎯 Propósito
+### 🎯 Purpose
 
-Usar dados e IA para resolver problema de verdade, principalmente de pequenas e médias empresas que não têm um time de tecnologia: menos trabalho manual, menos ligação perdida e decisão baseada em número.
+Turn scattered operational data into reliable platforms and AI products that people actually use: fewer manual steps, faster decisions, and systems that keep running when nobody is watching.
 
 ---
 
-### 🧰 Stack
+### 📊 Highlights
 
-**Linguagens**<br>
+| | |
+|---|---|
+| 🥉🥈🥇 **Medallion platform for SAP B1** | Bronze, silver and gold layers; **2.2M+** business partner, invoice and payment records migrated for **1,000+** cooperative members. |
+| 🔁 **Idempotent Airflow ETL** | Watermark-based incremental extraction with controlled concurrency: **98% success** across **870 runs** on a 15-minute cycle. |
+| ⚡ **API latency** | .NET 8 API + Next.js front end with Redis caching: p99 from **1.8s to under 95ms** for credit analysis. |
+| 🌐 **Distributed integration platform** | **100M+ records** across **42 scheduled Python pipelines** connecting operational systems, CRM and BigQuery. |
+| 🤖 **LLM contract extraction** | Gemini 2.5 Flash + Pydantic Structured Outputs: **99.6% JSON schema compliance**, **65% lower token cost** than GPT-4. |
+| 📈 **Observability** | Idempotent processing, automated retries and centralized logging with Grafana + Loki. |
+
+---
+
+### 🧰 Tech stack
+
+**Languages & Frameworks**<br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
 
-**Dados e BI**<br>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+**Data Engineering & Orchestration**<br>
+<img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" />
+<img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" />
 <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" />
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Cloud_Storage-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/SAP_Business_One-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" />
 
-**IA e Voz**<br>
-<img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+**AI & Machine Learning**<br>
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
 <img src="https://img.shields.io/badge/LiveKit_Agents-1F1F1F?style=for-the-badge&logo=webrtc&logoColor=white" />
-<img src="https://img.shields.io/badge/Deepgram_STT-13EF93?style=for-the-badge&logoColor=black" />
-<img src="https://img.shields.io/badge/Cartesia_TTS-5B5BD6?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Tool_Calling-412991?style=for-the-badge&logoColor=white" />
 
-**Infra e Ferramentas**<br>
+**DevOps & Observability**<br>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
+<img src="https://img.shields.io/badge/Loki-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
+<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+<img src="https://img.shields.io/badge/Hangfire-5C2D91?style=for-the-badge&logoColor=white" />
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
 
 ---
 
-### 🚀 Projetos em destaque
+### 🚀 Side projects
 
-| Projeto | O que faz | Stack |
+| Project | What it does | Stack |
 |---|---|---|
-| **🐾 Toca** | Recepcionista virtual por voz, 24h, para clínicas veterinárias. Reconhece o tutor pelo número, consulta horários livres por profissional, agenda e remarca, trata emergências e registra transcrição e custo de cada ligação. Multi-empresa. | Python · LiveKit · Claude · Deepgram · Cartesia · Postgres (Supabase) · Docker |
-| **☕ Agro Voice** | Atendente de voz para armazém de café: agenda entrega de café em janelas com vagas limitadas, consulta saldo depositado, informa a cotação do dia e deixa recado para a equipe. Sem overbooking mesmo com várias ligações ao mesmo tempo. | Python · LiveKit · Claude · SQLAlchemy · Postgres · Docker |
-| **💅 [Studio Lari Designer](https://landing-lari-designer.vercel.app)** | Landing page de um estúdio de sobrancelhas com agendamento online integrado (Cal.com), mapa e SEO local. | HTML · CSS · JavaScript · Vercel |
+| **🐾 Toca** | 24/7 voice receptionist for veterinary clinics: recognizes callers, books and reschedules by real availability, handles emergencies and logs transcript and cost per call. Multi-tenant. | Python · LiveKit · Claude · Deepgram · Cartesia · Postgres · Docker |
+| **☕ Agro Voice** | Voice agent for a coffee warehouse: books delivery windows with limited slots, checks stored balance, quotes the daily price. No overbooking under concurrent calls. | Python · LiveKit · Claude · SQLAlchemy · Postgres · Docker |
+| **💅 [Studio Lari Designer](https://landing-lari-designer.vercel.app)** | Landing page for a brow studio with online booking (Cal.com), map and local SEO. | HTML · CSS · JavaScript · Vercel |
 
-### 🧠 Como eu construo
+### 🧠 How I build
 
-- **Regra crítica fica no banco:** constraints e `UPDATE` condicional garantem que dois clientes nunca peguem o mesmo horário.
-- **Custo medido desde o primeiro dia:** cada conversa registra duração, ferramentas chamadas e custo de STT, LLM e TTS.
-- **Funções puras onde dá:** cálculo de agenda separado do resto, fácil de testar.
-- **Feito para falar português de verdade:** datas, valores e protocolos formatados para soar natural na voz.
+- **Idempotent by default:** every pipeline can rerun safely.
+- **Incremental over full loads:** watermarks and controlled concurrency.
+- **Validated LLM output:** schemas, structured outputs and cost tracked per call.
+- **Observable and automated:** logs, retries, CI/CD and backups from day one.
 
----
-
-<p align="center"><i>Dados bem tratados viram decisão. IA bem aplicada vira tempo livre.</i></p>
+<p align="center"><i>Reliable data becomes decisions. Well-applied AI becomes time back.</i></p>
